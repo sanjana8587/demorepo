@@ -1,4 +1,4 @@
 # demorepo
 This is demo repo for practice
 <br>
-Author - Sanjana
+Author - Sanjana Roy
